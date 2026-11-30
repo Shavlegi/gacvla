@@ -283,6 +283,37 @@ def fetch_terabank():
     return clean_rates(out)
 
 
+def fetch_expresslombard():
+    """Express Lombard public JSON API (GET, no key): get-currencies.
+    Requires an x-lang header (ka/en) — without it the API answers 400.
+    Returns USD/EUR/GBP (RUB/TRY are advertised on the site but the API
+    does not return them). rateBuy/rateSell follow the usual convention:
+    buy = what the lombard pays for your currency, sell = what you pay it.
+    rateWeight is 1 for all three currencies; divide by it defensively."""
+    url = "https://www.expresslombard.ge/api/currencies/get-currencies"
+    headers = dict(UA)
+    headers["x-lang"] = "ka"
+    r = requests.get(url, headers=headers, timeout=20)
+    r.raise_for_status()
+    data = r.json()
+    if data.get("code") != 0 or not isinstance(data.get("result"), list):
+        raise ValueError("unexpected get-currencies response")
+    out = {}
+    for it in data["result"]:
+        code = it.get("currency")
+        if code == "RUR":
+            code = "RUB"
+        if code not in WANTED:
+            continue
+        weight = parse_num(it.get("rateWeight")) or 1
+        weight = weight or 1
+        buy = parse_num(it.get("rateBuy"))
+        sell = parse_num(it.get("rateSell"))
+        out[code] = {"buy": buy / weight if buy is not None else None,
+                     "sell": sell / weight if sell is not None else None}
+    return clean_rates(out)
+
+
 SOURCES = [
     # (id, name, type, url, fetcher, note)
     ("tbc", "თიბისი", "bank", "https://tbcbank.ge/ka/valutis-kursi",
@@ -307,6 +338,8 @@ SOURCES = [
      lambda ctx: fetch_valuto(), None),
     ("kursi", "kursi.ge", "exchange", "https://kursi.ge/",
      lambda ctx: ctx["kursi"], None),
+    ("expresslombard", "ექსპრეს ლომბარდი", "exchange", "https://www.expresslombard.ge/ka/valutis-kursebi",
+     lambda ctx: fetch_expresslombard(), None),
 ]
 
 
