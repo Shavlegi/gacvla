@@ -15,7 +15,7 @@
       "name": "თიბისი",
       "type": "bank",
       "url": "https://tbcbank.ge/ka/valutis-kursi",
-      "updated_at": "2026-12-09T23:00:53+00:00",
+      "updated_at": "2026-12-09T23:30:54+00:00",
       "rates": {
         "USD": {
           "buy": 2.556,
@@ -36,7 +36,7 @@
       "name": "საქართველოს ბანკი",
       "type": "bank",
       "url": "https://bankofgeorgia.ge/ka/retail",
-      "updated_at": "2026-12-09T23:00:53+00:00",
+      "updated_at": "2026-12-09T23:30:54+00:00",
       "rates": {
         "USD": {
           "buy": 2.5565,
@@ -47,8 +47,8 @@
           "sell": 2.86
         },
         "GBP": {
-          "buy": 3.328,
-          "sell": 3.426
+          "buy": 3.33,
+          "sell": 3.428
         },
         "RUB": {
           "buy": 0.0238,
@@ -65,7 +65,7 @@
       "name": "ლიბერთი",
       "type": "bank",
       "url": "https://www.libertybank.ge/ka/",
-      "updated_at": "2026-12-09T23:00:53+00:00",
+      "updated_at": "2026-12-09T23:30:54+00:00",
       "rates": {
         "USD": {
           "buy": 2.538,
@@ -94,7 +94,7 @@
       "name": "ბაზისბანკი",
       "type": "bank",
       "url": "https://basisbank.ge/",
-      "updated_at": "2026-12-09T23:00:53+00:00",
+      "updated_at": "2026-12-09T23:30:54+00:00",
       "rates": {
         "USD": {
           "buy": 2.55,
@@ -119,7 +119,7 @@
       "name": "პროკრედიტი",
       "type": "bank",
       "url": "https://www.procreditbank.ge/en/exchange",
-      "updated_at": "2026-12-09T23:00:53+00:00",
+      "updated_at": "2026-12-09T23:30:54+00:00",
       "rates": {
         "USD": {
           "buy": 2.538,
@@ -144,7 +144,7 @@
       "name": "ქართუ",
       "type": "bank",
       "url": "https://www.cartubank.ge/index.php?m=402&lng=eng",
-      "updated_at": "2026-12-09T23:00:53+00:00",
+      "updated_at": "2026-12-09T23:30:54+00:00",
       "rates": {
         "USD": {
           "buy": 2.55,
@@ -170,7 +170,7 @@
       "name": "ჰალიკი",
       "type": "bank",
       "url": "https://halykbank.ge/ka/individuals/currency",
-      "updated_at": "2026-12-09T23:00:53+00:00",
+      "updated_at": "2026-12-09T23:30:54+00:00",
       "rates": {
         "USD": {
           "buy": 2.578,
@@ -195,7 +195,7 @@
       "name": "თერაბანკი",
       "type": "bank",
       "url": "https://terabank.ge/en/retail/exchangerates",
-      "updated_at": "2026-12-09T23:00:53+00:00",
+      "updated_at": "2026-12-09T23:30:54+00:00",
       "rates": {
         "USD": {
           "buy": 2.586,
@@ -225,15 +225,15 @@
       "name": "რიკო კრედიტი",
       "type": "exchange",
       "url": "https://www.rico.ge/ka/",
-      "updated_at": "2026-12-09T23:00:53+00:00",
+      "updated_at": "2026-12-09T23:30:54+00:00",
       "rates": {
         "USD": {
           "buy": 2.585,
           "sell": 2.589
         },
         "EUR": {
-          "buy": 2.813,
-          "sell": 2.823
+          "buy": 2.814,
+          "sell": 2.824
         },
         "RUB": {
           "buy": 0.0293,
@@ -244,8 +244,8 @@
           "sell": 0.051
         },
         "GBP": {
-          "buy": 3.355,
-          "sell": 3.375
+          "buy": 3.357,
+          "sell": 3.377
         }
       }
     },
@@ -283,7 +283,7 @@
       "name": "kursi.ge",
       "type": "exchange",
       "url": "https://kursi.ge/",
-      "updated_at": "2026-12-09T23:00:53+00:00",
+      "updated_at": "2026-12-09T23:30:54+00:00",
       "rates": {
         "USD": {
           "buy": 2.5862,
@@ -304,22 +304,22 @@
       "name": "ექსპრეს ლომბარდი",
       "type": "exchange",
       "url": "https://www.expresslombard.ge/ka/valutis-kursebi",
-      "updated_at": "2026-12-09T23:00:53+00:00",
+      "updated_at": "2026-12-09T23:30:54+00:00",
       "rates": {
-        "USD": {
-          "buy": 2.5865,
-          "sell": 2.5905
-        },
         "EUR": {
           "buy": 2.815,
           "sell": 2.825
         },
+        "USD": {
+          "buy": 2.5865,
+          "sell": 2.5905
+        },
         "GBP": {
-          "buy": 3.367,
-          "sell": 3.387
+          "buy": 3.369,
+          "sell": 3.389
         }
       }
     }
   ],
-  "updated_at": "2026-12-09T23:00:53+00:00"
+  "updated_at": "2026-12-09T23:30:54+00:00"
 }
