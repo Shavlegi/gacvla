@@ -1,12 +1,12 @@
 {
   "nbg": {
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "rates": {
-      "EUR": 2.7688,
-      "GBP": 3.3071,
-      "RUB": 0.031038,
-      "TRY": 0.0504,
-      "USD": 2.5857
+      "EUR": 2.7712,
+      "GBP": 3.3074,
+      "RUB": 0.031054,
+      "TRY": 0.0503,
+      "USD": 2.5851
     }
   },
   "sources": [
@@ -15,19 +15,19 @@
       "name": "თიბისი",
       "type": "bank",
       "url": "https://tbcbank.ge/ka/valutis-kursi",
-      "updated_at": "2026-12-18T12:30:49+00:00",
+      "updated_at": "2026-12-18T13:00:56+00:00",
       "rates": {
         "USD": {
           "buy": 2.553,
           "sell": 2.615
         },
         "EUR": {
-          "buy": 2.73,
-          "sell": 2.807
+          "buy": 2.728,
+          "sell": 2.804
         },
         "RUB": {
           "buy": 0.025,
-          "sell": 0.0364
+          "sell": 0.0363
         }
       }
     },
@@ -36,19 +36,19 @@
       "name": "საქართველოს ბანკი",
       "type": "bank",
       "url": "https://bankofgeorgia.ge/ka/retail",
-      "updated_at": "2026-12-18T12:30:49+00:00",
+      "updated_at": "2026-12-18T13:00:56+00:00",
       "rates": {
         "USD": {
           "buy": 2.553,
           "sell": 2.617
         },
         "EUR": {
-          "buy": 2.73,
-          "sell": 2.808
+          "buy": 2.728,
+          "sell": 2.806
         },
         "GBP": {
-          "buy": 3.26,
-          "sell": 3.356
+          "buy": 3.258,
+          "sell": 3.354
         },
         "RUB": {
           "buy": 0.0234,
@@ -65,19 +65,19 @@
       "name": "ლიბერთი",
       "type": "bank",
       "url": "https://www.libertybank.ge/ka/",
-      "updated_at": "2026-12-18T12:30:49+00:00",
+      "updated_at": "2026-12-18T13:00:56+00:00",
       "rates": {
         "USD": {
           "buy": 2.537,
           "sell": 2.637
         },
         "EUR": {
-          "buy": 2.709,
-          "sell": 2.825
+          "buy": 2.71,
+          "sell": 2.826
         },
         "GBP": {
-          "buy": 3.224,
-          "sell": 3.395
+          "buy": 3.225,
+          "sell": 3.396
         },
         "RUB": {
           "buy": 0.0215,
@@ -94,7 +94,7 @@
       "name": "ბაზისბანკი",
       "type": "bank",
       "url": "https://basisbank.ge/",
-      "updated_at": "2026-12-18T12:30:49+00:00",
+      "updated_at": "2026-12-18T13:00:56+00:00",
       "rates": {
         "USD": {
           "buy": 2.56,
@@ -119,19 +119,19 @@
       "name": "პროკრედიტი",
       "type": "bank",
       "url": "https://www.procreditbank.ge/en/exchange",
-      "updated_at": "2026-12-18T12:30:49+00:00",
+      "updated_at": "2026-12-18T13:00:56+00:00",
       "rates": {
         "USD": {
           "buy": 2.535,
           "sell": 2.635
         },
         "EUR": {
-          "buy": 2.699,
-          "sell": 2.848
+          "buy": 2.697,
+          "sell": 2.846
         },
         "GBP": {
-          "buy": 3.232,
-          "sell": 3.383
+          "buy": 3.234,
+          "sell": 3.385
         },
         "TRY": {
           "buy": 0.045,
@@ -144,7 +144,7 @@
       "name": "ქართუ",
       "type": "bank",
       "url": "https://www.cartubank.ge/index.php?m=402&lng=eng",
-      "updated_at": "2026-12-18T12:30:49+00:00",
+      "updated_at": "2026-12-18T13:00:56+00:00",
       "rates": {
         "USD": {
           "buy": 2.555,
@@ -170,7 +170,7 @@
       "name": "ჰალიკი",
       "type": "bank",
       "url": "https://halykbank.ge/ka/individuals/currency",
-      "updated_at": "2026-12-18T12:30:49+00:00",
+      "updated_at": "2026-12-18T13:00:56+00:00",
       "rates": {
         "USD": {
           "buy": 2.577,
@@ -185,7 +185,7 @@
           "sell": 3.331
         },
         "RUB": {
-          "buy": 0.021,
+          "buy": 0.022,
           "sell": 0.032
         }
       }
@@ -195,7 +195,7 @@
       "name": "თერაბანკი",
       "type": "bank",
       "url": "https://terabank.ge/en/retail/exchangerates",
-      "updated_at": "2026-12-18T12:30:49+00:00",
+      "updated_at": "2026-12-18T13:00:56+00:00",
       "rates": {
         "USD": {
           "buy": 2.584,
@@ -225,7 +225,7 @@
       "name": "რიკო კრედიტი",
       "type": "exchange",
       "url": "https://www.rico.ge/ka/",
-      "updated_at": "2026-12-18T12:30:49+00:00",
+      "updated_at": "2026-12-18T13:00:56+00:00",
       "rates": {
         "USD": {
           "buy": 2.585,
@@ -236,16 +236,16 @@
           "sell": 2.775
         },
         "RUB": {
-          "buy": 0.0291,
-          "sell": 0.03
+          "buy": 0.029,
+          "sell": 0.0299
         },
         "TRY": {
           "buy": 0.048,
           "sell": 0.051
         },
         "GBP": {
-          "buy": 3.289,
-          "sell": 3.309
+          "buy": 3.29,
+          "sell": 3.31
         }
       }
     },
@@ -254,7 +254,7 @@
       "name": "ვალუტო",
       "type": "exchange",
       "url": "https://valuto.ge/",
-      "updated_at": "2026-12-18T12:30:49+00:00",
+      "updated_at": "2026-12-18T13:00:56+00:00",
       "rates": {
         "EUR": {
           "buy": 2.765,
@@ -266,7 +266,7 @@
         },
         "RUB": {
           "buy": 0.0254,
-          "sell": 0.0311
+          "sell": 0.0312
         },
         "TRY": {
           "buy": 0.0493,
@@ -283,15 +283,15 @@
       "name": "kursi.ge",
       "type": "exchange",
       "url": "https://kursi.ge/",
-      "updated_at": "2026-12-18T12:30:49+00:00",
+      "updated_at": "2026-12-18T13:00:56+00:00",
       "rates": {
         "USD": {
           "buy": 2.5832,
           "sell": 2.5892
         },
         "EUR": {
-          "buy": 2.765,
-          "sell": 2.78
+          "buy": 2.763,
+          "sell": 2.778
         },
         "RUB": {
           "buy": 0.0302,
@@ -304,12 +304,8 @@
       "name": "ექსპრეს ლომბარდი",
       "type": "exchange",
       "url": "https://www.expresslombard.ge/ka/valutis-kursebi",
-      "updated_at": "2026-12-18T12:30:49+00:00",
+      "updated_at": "2026-12-18T13:00:56+00:00",
       "rates": {
-        "EUR": {
-          "buy": 2.764,
-          "sell": 2.772
-        },
         "GBP": {
           "buy": 3.299,
           "sell": 3.315
@@ -317,9 +313,13 @@
         "USD": {
           "buy": 2.584,
           "sell": 2.586
+        },
+        "EUR": {
+          "buy": 2.764,
+          "sell": 2.772
         }
       }
     }
   ],
-  "updated_at": "2026-12-18T12:30:49+00:00"
+  "updated_at": "2026-12-18T13:00:56+00:00"
 }
