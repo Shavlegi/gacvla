@@ -15,7 +15,7 @@
       "name": "თიბისი",
       "type": "bank",
       "url": "https://tbcbank.ge/ka/valutis-kursi",
-      "updated_at": "2026-12-18T10:00:57+00:00",
+      "updated_at": "2026-12-18T10:30:54+00:00",
       "rates": {
         "USD": {
           "buy": 2.553,
@@ -26,8 +26,8 @@
           "sell": 2.807
         },
         "RUB": {
-          "buy": 0.0249,
-          "sell": 0.0363
+          "buy": 0.025,
+          "sell": 0.0364
         }
       }
     },
@@ -36,23 +36,23 @@
       "name": "საქართველოს ბანკი",
       "type": "bank",
       "url": "https://bankofgeorgia.ge/ka/retail",
-      "updated_at": "2026-12-18T10:00:57+00:00",
+      "updated_at": "2026-12-18T10:30:54+00:00",
       "rates": {
         "USD": {
-          "buy": 2.5535,
-          "sell": 2.6175
+          "buy": 2.553,
+          "sell": 2.617
         },
         "EUR": {
-          "buy": 2.733,
-          "sell": 2.811
+          "buy": 2.732,
+          "sell": 2.81
         },
         "GBP": {
-          "buy": 3.26,
-          "sell": 3.356
+          "buy": 3.256,
+          "sell": 3.352
         },
         "RUB": {
           "buy": 0.0234,
-          "sell": 0.033
+          "sell": 0.0331
         },
         "TRY": {
           "buy": 0.0468,
@@ -65,19 +65,19 @@
       "name": "ლიბერთი",
       "type": "bank",
       "url": "https://www.libertybank.ge/ka/",
-      "updated_at": "2026-12-18T10:00:57+00:00",
+      "updated_at": "2026-12-18T10:30:54+00:00",
       "rates": {
         "USD": {
           "buy": 2.537,
           "sell": 2.637
         },
         "EUR": {
-          "buy": 2.714,
-          "sell": 2.83
+          "buy": 2.713,
+          "sell": 2.829
         },
         "GBP": {
-          "buy": 3.224,
-          "sell": 3.395
+          "buy": 3.221,
+          "sell": 3.392
         },
         "RUB": {
           "buy": 0.0216,
@@ -94,7 +94,7 @@
       "name": "ბაზისბანკი",
       "type": "bank",
       "url": "https://basisbank.ge/",
-      "updated_at": "2026-12-18T10:00:57+00:00",
+      "updated_at": "2026-12-18T10:30:54+00:00",
       "rates": {
         "USD": {
           "buy": 2.56,
@@ -119,19 +119,19 @@
       "name": "პროკრედიტი",
       "type": "bank",
       "url": "https://www.procreditbank.ge/en/exchange",
-      "updated_at": "2026-12-18T10:00:57+00:00",
+      "updated_at": "2026-12-18T10:30:54+00:00",
       "rates": {
         "USD": {
           "buy": 2.535,
-          "sell": 2.636
+          "sell": 2.635
         },
         "EUR": {
           "buy": 2.699,
           "sell": 2.848
         },
         "GBP": {
-          "buy": 3.233,
-          "sell": 3.384
+          "buy": 3.232,
+          "sell": 3.383
         },
         "TRY": {
           "buy": 0.045,
@@ -144,7 +144,7 @@
       "name": "ქართუ",
       "type": "bank",
       "url": "https://www.cartubank.ge/index.php?m=402&lng=eng",
-      "updated_at": "2026-12-18T10:00:57+00:00",
+      "updated_at": "2026-12-18T10:30:54+00:00",
       "rates": {
         "USD": {
           "buy": 2.555,
@@ -170,7 +170,7 @@
       "name": "ჰალიკი",
       "type": "bank",
       "url": "https://halykbank.ge/ka/individuals/currency",
-      "updated_at": "2026-12-18T10:00:57+00:00",
+      "updated_at": "2026-12-18T10:30:54+00:00",
       "rates": {
         "USD": {
           "buy": 2.577,
@@ -195,7 +195,7 @@
       "name": "თერაბანკი",
       "type": "bank",
       "url": "https://terabank.ge/en/retail/exchangerates",
-      "updated_at": "2026-12-18T10:00:57+00:00",
+      "updated_at": "2026-12-18T10:30:54+00:00",
       "rates": {
         "USD": {
           "buy": 2.584,
@@ -225,27 +225,27 @@
       "name": "რიკო კრედიტი",
       "type": "exchange",
       "url": "https://www.rico.ge/ka/",
-      "updated_at": "2026-12-18T10:00:57+00:00",
+      "updated_at": "2026-12-18T10:30:54+00:00",
       "rates": {
         "USD": {
           "buy": 2.585,
           "sell": 2.589
         },
         "EUR": {
-          "buy": 2.77,
-          "sell": 2.78
+          "buy": 2.768,
+          "sell": 2.778
         },
         "RUB": {
-          "buy": 0.0291,
-          "sell": 0.0301
+          "buy": 0.029,
+          "sell": 0.0299
         },
         "TRY": {
           "buy": 0.048,
           "sell": 0.051
         },
         "GBP": {
-          "buy": 3.289,
-          "sell": 3.309
+          "buy": 3.287,
+          "sell": 3.307
         }
       }
     },
@@ -254,7 +254,7 @@
       "name": "ვალუტო",
       "type": "exchange",
       "url": "https://valuto.ge/",
-      "updated_at": "2026-12-18T09:01:04+00:00",
+      "updated_at": "2026-12-18T10:30:54+00:00",
       "rates": {
         "EUR": {
           "buy": 2.767,
@@ -265,8 +265,8 @@
           "sell": 2.587
         },
         "RUB": {
-          "buy": 0.0253,
-          "sell": 0.0311
+          "buy": 0.0254,
+          "sell": 0.0312
         },
         "TRY": {
           "buy": 0.0493,
@@ -283,15 +283,15 @@
       "name": "kursi.ge",
       "type": "exchange",
       "url": "https://kursi.ge/",
-      "updated_at": "2026-12-18T10:00:57+00:00",
+      "updated_at": "2026-12-18T10:30:54+00:00",
       "rates": {
         "USD": {
-          "buy": 2.5832,
-          "sell": 2.5892
+          "buy": 2.5837,
+          "sell": 2.5897
         },
         "EUR": {
-          "buy": 2.767,
-          "sell": 2.782
+          "buy": 2.765,
+          "sell": 2.78
         },
         "RUB": {
           "buy": 0.0302,
@@ -304,22 +304,22 @@
       "name": "ექსპრეს ლომბარდი",
       "type": "exchange",
       "url": "https://www.expresslombard.ge/ka/valutis-kursebi",
-      "updated_at": "2026-12-18T10:00:57+00:00",
+      "updated_at": "2026-12-18T10:30:54+00:00",
       "rates": {
-        "EUR": {
-          "buy": 2.768,
-          "sell": 2.778
-        },
         "GBP": {
-          "buy": 3.299,
-          "sell": 3.317
+          "buy": 3.297,
+          "sell": 3.313
         },
         "USD": {
           "buy": 2.584,
-          "sell": 2.587
+          "sell": 2.586
+        },
+        "EUR": {
+          "buy": 2.768,
+          "sell": 2.776
         }
       }
     }
   ],
-  "updated_at": "2026-12-18T10:00:57+00:00"
+  "updated_at": "2026-12-18T10:30:54+00:00"
 }
