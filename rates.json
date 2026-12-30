@@ -15,7 +15,7 @@
       "name": "თიბისი",
       "type": "bank",
       "url": "https://tbcbank.ge/ka/valutis-kursi",
-      "updated_at": "2026-12-30T14:00:57+00:00",
+      "updated_at": "2026-12-30T14:30:57+00:00",
       "rates": {
         "USD": {
           "buy": 2.552,
@@ -36,7 +36,7 @@
       "name": "საქართველოს ბანკი",
       "type": "bank",
       "url": "https://bankofgeorgia.ge/ka/retail",
-      "updated_at": "2026-12-30T14:00:57+00:00",
+      "updated_at": "2026-12-30T14:30:57+00:00",
       "rates": {
         "USD": {
           "buy": 2.552,
@@ -47,12 +47,12 @@
           "sell": 2.78
         },
         "GBP": {
-          "buy": 3.239,
-          "sell": 3.335
+          "buy": 3.237,
+          "sell": 3.333
         },
         "RUB": {
-          "buy": 0.0233,
-          "sell": 0.0329
+          "buy": 0.0234,
+          "sell": 0.033
         },
         "TRY": {
           "buy": 0.0465,
@@ -65,7 +65,7 @@
       "name": "ლიბერთი",
       "type": "bank",
       "url": "https://www.libertybank.ge/ka/",
-      "updated_at": "2026-12-30T14:00:57+00:00",
+      "updated_at": "2026-12-30T14:30:57+00:00",
       "rates": {
         "USD": {
           "buy": 2.535,
@@ -94,7 +94,7 @@
       "name": "ბაზისბანკი",
       "type": "bank",
       "url": "https://basisbank.ge/",
-      "updated_at": "2026-12-30T14:00:57+00:00",
+      "updated_at": "2026-12-30T14:30:57+00:00",
       "rates": {
         "USD": {
           "buy": 2.56,
@@ -119,7 +119,7 @@
       "name": "პროკრედიტი",
       "type": "bank",
       "url": "https://www.procreditbank.ge/en/exchange",
-      "updated_at": "2026-12-30T14:00:57+00:00",
+      "updated_at": "2026-12-30T14:30:57+00:00",
       "rates": {
         "USD": {
           "buy": 2.534,
@@ -144,7 +144,7 @@
       "name": "ქართუ",
       "type": "bank",
       "url": "https://www.cartubank.ge/index.php?m=402&lng=eng",
-      "updated_at": "2026-12-30T14:00:57+00:00",
+      "updated_at": "2026-12-30T14:30:57+00:00",
       "rates": {
         "USD": {
           "buy": 2.555,
@@ -225,19 +225,19 @@
       "name": "რიკო კრედიტი",
       "type": "exchange",
       "url": "https://www.rico.ge/ka/",
-      "updated_at": "2026-12-30T14:00:57+00:00",
+      "updated_at": "2026-12-30T14:30:57+00:00",
       "rates": {
         "USD": {
           "buy": 2.584,
           "sell": 2.588
         },
         "EUR": {
-          "buy": 2.739,
-          "sell": 2.749
+          "buy": 2.74,
+          "sell": 2.75
         },
         "RUB": {
-          "buy": 0.0284,
-          "sell": 0.0299
+          "buy": 0.0285,
+          "sell": 0.03
         },
         "TRY": {
           "buy": 0.048,
@@ -254,7 +254,7 @@
       "name": "ვალუტო",
       "type": "exchange",
       "url": "https://valuto.ge/",
-      "updated_at": "2026-12-30T14:00:57+00:00",
+      "updated_at": "2026-12-30T14:30:57+00:00",
       "rates": {
         "EUR": {
           "buy": 2.738,
@@ -283,15 +283,15 @@
       "name": "kursi.ge",
       "type": "exchange",
       "url": "https://kursi.ge/",
-      "updated_at": "2026-12-30T14:00:57+00:00",
+      "updated_at": "2026-12-30T14:30:57+00:00",
       "rates": {
         "USD": {
           "buy": 2.5822,
           "sell": 2.5882
         },
         "EUR": {
-          "buy": 2.733,
-          "sell": 2.748
+          "buy": 2.735,
+          "sell": 2.753
         },
         "RUB": {
           "buy": 0.0304,
@@ -304,12 +304,8 @@
       "name": "ექსპრეს ლომბარდი",
       "type": "exchange",
       "url": "https://www.expresslombard.ge/ka/valutis-kursebi",
-      "updated_at": "2026-12-30T14:00:57+00:00",
+      "updated_at": "2026-12-30T14:30:57+00:00",
       "rates": {
-        "EUR": {
-          "buy": 2.737,
-          "sell": 2.745
-        },
         "USD": {
           "buy": 2.583,
           "sell": 2.585
@@ -317,9 +313,13 @@
         "GBP": {
           "buy": 3.278,
           "sell": 3.294
+        },
+        "EUR": {
+          "buy": 2.738,
+          "sell": 2.746
         }
       }
     }
   ],
-  "updated_at": "2026-12-30T14:00:57+00:00"
+  "updated_at": "2026-12-30T14:30:57+00:00"
 }
